@@ -3,195 +3,303 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <link rel="icon" href="images/favicon.png">
+    <title>Unsa Kanwal - Web Developer</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 <body>
-    <!-- Home -->
-    <div id="header">
-        <div class="container">
-            <nav>
-                <img src="images/logo.png" class="logo">
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about-me">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
-                </ul>
-                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
-            </nav>
-            <div class="header-text">
-                <h1>Hi,<br>I am <span>Unsa Kanwal</span><br>from Pakistan.</h1>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+    <nav id="navbar">
+        <img src="images/logo.png" class="logo" alt="Logo">
+        <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about-me">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+
+
+<!-- ══ HOME ══ -->
+<div id="header">
+    <!-- Background slides in from right -->
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="header-text">
+        <div class="hero-tag">✦ Available for projects</div>
+        <h1>Hi, I'm <span>Unsa Kanwal,</span><br>turning ideas into clean,<br>functional &amp; beautiful websites.</h1>
+        <p class="tagline">Full-Stack Web Developer — crafting pixel-perfect frontends, robust backends, and seamless digital experiences.</p>
+        <div class="hero-btns">
+            <a href="#portfolio" class="hero-btn primary">View My Work</a>
+            <a href="#contact" class="hero-btn outline">Let's Talk</a>
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+        <span>Scroll Down</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</div>
+
+<!-- ══ ABOUT ══ -->
+<div id="about-me">
+    <div class="container">
+        <div class="row">
+            <div class="profile-card-wrap reveal-left" id="card3dWrap">
+                <div class="profile-card" id="card3d">
+                    <div class="corner tl"></div><div class="corner tr"></div>
+                    <div class="corner bl"></div><div class="corner br"></div>
+                    <img src="images/mee.jpg" alt="Unsa Kanwal" class="profile-img">
+                    <div class="profile-name">Unsa Kanwal</div>
+                    <div class="profile-role">Full-Stack Web Developer</div>
+                    <div class="avail-badge"><span class="avail-dot"></span>Available for work</div>
+                    <div class="profile-stats">
+                        <div class="pstat"><div class="pstat-num">2+</div><div class="pstat-label">Years Exp.</div></div>
+                        <div class="pstat"><div class="pstat-num">30+</div><div class="pstat-label">Projects</div></div>
+                        <div class="pstat"><div class="pstat-num">5+</div><div class="pstat-label">Tech Stack</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-colon reveal-right">
+                <h1 class="sub-titlee">About Me</h1>
+                <p>Hi! I'm a Web Developer who turns ideas into sleek, responsive, and high-performing websites. Currently working remotely on full-stack projects, I build with HTML, CSS, JavaScript, React.js, Node.js, and MySQL/MongoDB. Along with custom web development, I also work with WordPress — creating modern, SEO-friendly, and fully responsive websites. From crafting pixel-perfect frontends to developing robust APIs and managing databases, I handle the entire web development cycle with precision. Clean code, smooth performance, and on-time delivery are my top priorities.<br><br>Got a website idea? Let's build something impactful together.</p>
+                <div class="tab-titlee">
+                    <p class="tab-link active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-link" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-link" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-content active-tab" id="skills">
+                    <ul>
+                        <li><span>Frontend</span>HTML · CSS · JavaScript · React.js · Responsive Design</li>
+                        <li><span>Backend</span>Node.js · Express.js · MySQL · MongoDB · RESTful APIs</li>
+                        <li><span>WordPress</span>Theme Customization · Plugin Integration · WooCommerce · SEO Optimization</li>
+                        <li><span>Soft Skills</span>Team Work · Communication · Leadership · Time Management</li>
+                        <li><span>Tools</span>Git &amp; GitHub · Canva · Adobe Illustrator · VS Code · Postman</li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="experience">
+                    <ul>
+                        <li><span>CodePulse</span>Full-stack project — responsive interfaces with HTML/CSS, React.js interactivity, backend with Node.js, Express.js, MySQL &amp; MongoDB. CRUD &amp; API integrations.</li>
+                        <li><span>FFC (Fauji Fertilizer Company)</span>IT Department internship — networking infrastructure, system management, and enterprise-level IT support.</li>
+                        <li><span>Skyhisoft</span>Built responsive web pages with HTML, CSS &amp; JavaScript. Managed company social media presence to boost engagement.</li>
+                        <li><span>Skillstrator</span>Full-stack development with HTML, CSS, JS, Node.js, Express.js &amp; MySQL. RESTful API integration and CRUD operations.</li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="education">
+                    <ul>
+                        <li><span>Women University Multan</span>Bachelors in Computer Science — 2022–2026 (Continuing)</li>
+                        <li><span>Sona Public School &amp; College</span>FSC Pre Engineering — 92% &nbsp;·&nbsp; 2019–2021</li>
+                        <li><span>Sona Public School &amp; College</span>SSC Science — 81% &nbsp;·&nbsp; 2017–2019</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </div>
-    <!-- About -->
-    <div id="about-me">
-        <div class="container">
-            <div class="row">
-                <div class="about-colon">
-                    <h1 class="sub-titlee">About Me</h1>
-                    <p>I’m a passionate web developer who enjoys turning ideas into real websites. I work on both the front end and back end, using tools like HTML, CSS, JavaScript, Node.js, and MySQL.<br>Currently studying Computer Science with a strong interest in coding, building real-world projects, and solving problems through technology.</p>
-                    <div class="tab-titlee">
-                        <p class="tab-link active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-link" onclick="opentab('experience')">Experience</p>
-                        <p class="tab-link" onclick="opentab('education')">Education</p>
-                    </div>
-                    <!-- skills -->
-                    <div class="tab-content active-tab" id="skills">
-                        <ul>
-                            <li><span>Languages</span><br>HTML<br>CSS<br>JavaScript<br>React<br>Node.js<br>MySQL</li>
-                            <li><span>Soft Skill</span><br>Management<br>Team Work<br>Leadership<br>Communication</li>
-                            <li><span>Computer Skills</span><br>Canva<br>Adobe illustrator</li>
-                        </ul>
-                    </div>
-                    <!-- Experience -->
-                    <div class="tab-content" id="experience">
-                        <ul>
-                            <li><span>Skyhisoft</span><br>Acquired foundational web development skills by building responsive and interactive web pages using HTML, CSS, and JavaScript.</li>
-                            <li><span>Skillstrator</span><br>Gained practical experience in full-stack web development by building dynamic, responsive websites using HTML, CSS, JavaScript, Node.js, Express.js, and MySQL, including RESTful API integration and CRUD operations.</li>
-                            <li><span>FFC</span><br>Completed networking training at FFC, gaining foundational knowledge of network infrastructure, protocols, and troubleshooting techniques.</li><br><br>
-                        </ul>
-                    </div>
-                    <!-- Education -->
-                    <div class="tab-content" id="education">
-                        <ul>
-                            <li>Women University Multan<br>Becholors in Computer Science<br><span>2022-2026(Continue)</span></li>
-                            <li>Sona Public School & College<br>FSC Pre Engineering with 92%<br><span>2019-2021</span></li>
-                            <li>Sona Public School & College<br>SSC Science with 81%<br><span>2017-2019</span></li>
-                            <br><br><br>
-                        </ul>
-                    </div>
-                </div>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-titlee reveal">My Services</h1>
+        <div class="services-list">
+            <div class="reveal d1"><i class="fa-solid fa-code"></i><h2>Web Development</h2><p>Responsive, high-performing websites using HTML, CSS, JavaScript, React.js, Node.js, MySQL or MongoDB with clean design and cross-device compatibility.</p></div>
+            <div class="reveal d2"><i class="fa-solid fa-server"></i><h2>Backend Development</h2><p>Secure, scalable backend systems with Node.js and Express.js — RESTful APIs, database connectivity, CRUD operations, and AJAX integration.</p></div>
+            <div class="reveal d3"><i class="fa-solid fa-paintbrush"></i><h2>Frontend Design</h2><p>Clean, modern, user-friendly interfaces with attention to layout, color, and responsiveness. Visuals via Canva &amp; Adobe Illustrator.</p></div>
+            <div class="reveal d4"><i class="fa-solid fa-wordpress"></i><h2>WordPress Development</h2><p>Custom WordPress websites — themes, plugins, WooCommerce stores, and SEO optimization for improved performance and UX.</p></div>
+            <div class="reveal d5"><i class="fa-solid fa-plug"></i><h2>API Integration</h2><p>Connecting websites with third-party APIs for better functionality, data flow, and dynamic content management.</p></div>
+            <div class="reveal d6"><i class="fa-solid fa-brain"></i><h2>Maintenance &amp; Optimization</h2><p>Updating, debugging, and improving website speed, performance, and overall user experience for smooth operation.</p></div>
+            <div class="reveal d7"><i class="fa-solid fa-object-ungroup"></i><h2>UI/UX Implementation</h2><p>Translating design ideas into interactive web experiences that look great on all devices with usability and accessibility first.</p></div>
+            <div class="reveal d8"><i class="fa-solid fa-upload"></i><h2>Version Control &amp; Deployment</h2><p>Git &amp; GitHub project management, deploying via Netlify, Vercel, or cPanel for smooth launches and updates.</p></div>
+        </div>
+    </div>
+</div>
+
+<!-- ══ PORTFOLIO ══ -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-titlee reveal">My Work</h1>
+        <div class="work-list">
+            <div class="work reveal d1"><span class="work-num">01</span><img src="images/aetrex.svg" alt="Aetrex UAE"><div class="layers"><h3>Aetrex UAE</h3><p>Orthopedic &amp; comfort footwear e-commerce for the UAE. Custom Shopify storefront with advanced filtering.</p><a href="https://aetrex.ae/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d2"><span class="work-num">02</span><img src="images/vivobarefoot.svg" alt="Vivo Barefoot ME"><div class="layers"><h3>Vivo Barefoot ME</h3><p>Minimalist barefoot footwear brand for the Middle East with a performance-focused shopping experience.</p><a href="https://vivobarefoot.me/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d3"><span class="work-num">03</span><img src="images/farada.svg" alt="Farada UAE"><div class="layers"><h3>Farada UAE</h3><p>Modern retail platform for the UAE market with seamless browsing, product discovery, and checkout.</p><a href="https://farada.ae/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d4"><span class="work-num">04</span><img src="images/soletherapy.svg" alt="Sole Therapy"><div class="layers"><h3>Sole Therapy</h3><p>Therapeutic footwear e-commerce built for trust and conversion with a clean clinical aesthetic.</p><a href="https://soletherapy.ae/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d1"><span class="work-num">05</span><img src="images/pixellogic.svg" alt="Pixel Logic"><div class="layers"><h3>Pixel Logic</h3><p>Digital agency website showcasing services, portfolio, and brand identity with bold modern design.</p><a href="https://pixellogic.org" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d2"><span class="work-num">06</span><img src="images/webflow_proj.svg" alt="Webflow"><div class="layers"><h3>Webflow Build</h3><p>Pixel-perfect, animation-rich Webflow development with full CMS integration and responsive design.</p><a href="https://webflow.com/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d3"><span class="work-num">07</span><img src="images/tishcommerce.svg" alt="TishCommerce"><div class="layers"><h3>TishCommerce</h3><p>Full-stack e-commerce on Next.js with blazing-fast performance, modern UI, and smooth checkout.</p><a href="https://tishcommerce.vercel.app/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+            <div class="work reveal d4"><span class="work-num">08</span><img src="images/wisebusinessplans.svg" alt="Wise Business Plans"><div class="layers"><h3>Wise Business Plans</h3><p>Professional business planning platform with conversion-optimised landing pages and lead funnels.</p><a href="https://wisebusinessplans.com/" target="_blank" class="btn">Visit Live <span>→</span></a></div></div>
+        </div>
+    </div>
+</div>
+
+<!-- ══ CONTACT ══ -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left reveal-left">
+                <h1 class="sub-titlee">Contact Me</h1>
+                <p>
+                  <i class="fa-solid fa-paper-plane"></i> 
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=unsakanwal37@gmail.com" target="_blank">unsakanwal37@gmail.com</a>
+                </p>
+                
+                <p>
+                  <i class="fa-solid fa-phone"></i> 
+                  <a href="tel:+923343509273" target="_blank">+92 3343509273</a>
+                </p>
+                <a href="images/Resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right reveal-right">
+                <form id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Send Message</button>
+                </form>
             </div>
         </div>
     </div>
-    <!-- Services -->
-     <div id="services">
-        <div class="container">
-            <h1 class="sub-titlee">My Services</h1>
-            <div class="services-list">
-                <div>
-                    <i class="fa-solid fa-code"></i>
-                    <h2>Web Development</h2>
-                    <p>I create responsive, user-friendly, and visually appealing websites using modern frontend technologies like HTML, CSS, and JavaScript. Whether it's a landing page, portfolio, or multi-page site, I focus on clean design and cross-device compatibility.</p>
-                    <a href="#">Learn More</a>                
-                </div>
-                <div>
-                    <i class="fa-solid fa-server"></i>
-                    <h2>Backend Development</h2>
-                    <p>Using Node.js, Express.js, and MySQL, I develop server-side logic, manage databases, and build RESTful APIs to connect your frontend with the backend. I also implement complete CRUD operations, handle JSON data, and integrate APIs using AJAX for dynamic content.</p>
-                    <a href="#">Learn More</a>
-                </div>
-                <div>
-                    <i class="fa-solid fa-paintbrush"></i>
-                    <h2>Design Services</h2>
-                    <p>I design eye-catching visuals using<br>
-                        <b>Canva:</b>Social media posts, presentations, posters, and flyers.<br>
-                        <b>Adobe Illustrator:</b>Logos, vector illustrations, banners, and creative layouts for brand identity.
-                    </p>
-                    <br>
-                    <br>
-                    <a href="#">Learn More</a>
-            </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+ <div class="footer-bottom-bar">
+    <div class="footer-bot-brand">
+        <img src="images/logo.png" alt="Unsa Kanwal" class="footer-bot-logo">
+        <p class="footer-bot-role">Full-Stack Web Developer</p>
+        <p class="footer-bot-desc">Building high-performance digital experiences from Multan, Pakistan.</p>
+    </div>
+
+    <div class="footer-bot-links">
+        <h5>QUICK LINKS</h5>
+        <ul>
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about-me">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-bot-social">
+        <h5>CONNECT WITH ME</h5>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/profile.php?id=61576125266545" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/unsa-kanwal-b15ab536a/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/unsakanwal" target="_blank"><i class="fa-brands fa-github"></i></a>
         </div>
-     </div>
+        <p class="footer-bot-email">unsakanwal37@gmail.com</p>
+    </div>
+</div>
+<div class="footer-copyright">
+    <span>© 2026 Unsa Kanwal. All rights reserved.</span>
+    <span class="footer-cr-right">Crafted with <span class="footer-accent">{code}</span> &amp; passion</span>
+</div>
+ 
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+  emailjs.init("ivx4LAne5hP71195M");
+})();
+</script>
+<script>
+/* ── CURSOR ── */
+const dot = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+if(dot&&ring){
+    document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+    (function anim(){rx+=(mx-rx)*0.14;ry+=(my-ry)*0.14;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(anim);})();
+    document.querySelectorAll('a,button,.work,.services-list div,.tab-link').forEach(el=>{
+        el.addEventListener('mouseenter',()=>{ring.style.transform='translate(-50%,-50%) scale(1.6)';ring.style.borderColor='rgba(231,133,48,0.85)';});
+        el.addEventListener('mouseleave',()=>{ring.style.transform='translate(-50%,-50%) scale(1)';ring.style.borderColor='rgba(231,133,48,0.55)';});
+    });
+}
 
-     <!-- Portfolio -->
-      <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-titlee">My Work</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/chatbot.png" >
-                    <div class="layers">
-                        <h3>Chatbot</h3>
-                        <p>Developed an interactive chatbot capable of responding to user inputs, enhancing user engagement and automating responses using web technologies.</p>
-                        <a href="#"><i class="fa-brands fa-rocketchat"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/store.png" >
-                    <div class="layers">
-                        <h3>Elite Store</h3>
-                        <p>Designed and developed Elite Store, a modern and responsive e-commerce website featuring product listings, user-friendly navigation, and a seamless shopping experience using web development technologies.</p>
-                        <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/hospital.png" >
-                    <div class="layers">
-                        <h3>Hospital Management System</h3>
-                        <p>Developed a Hospital Management System to streamline patient records, appointments, and staff management, featuring CRUD operations and a user-friendly interface for efficient healthcare administration.</p>
-                        <a href="#"><i class="fa-solid fa-hospital"></i></a>
-                    </div>
-                </div>
-            </div>
-            <a href="#" class="btn">See more</a>
-        </div>
-      </div>
+/* ── NAV SCROLL ── */
+window.addEventListener('scroll',()=>{ document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50); });
 
-      <!-- Contact -->
-       <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-titlee">Contact Me</h1>
-                    <p><i class="fa-solid fa-paper-plane"></i> smmunsakanwal1@gmail.com</p>
-                    <p><i class="fa-solid fa-phone"></i> 03343509273</p>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/profile.php?id=61576125266545"><i class="fa-brands fa-facebook"></i></a>
-                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
-                        <a href="https://github.com/unsakanwal"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <a href="images/Unsa's CV.pdf" download class="btn btn2">Download CV</a>
-                </div>
-                <div class="contact-right">
-                    <form>
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                        <button type="submit" class="btn btn2">Submit</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-       </div>
+/* ── TABS ── */
+var tablinks=document.getElementsByClassName("tab-link");
+var tabcontents=document.getElementsByClassName("tab-content");
+function opentab(tabname){
+    for(var tl of tablinks) tl.classList.remove("active-link");
+    for(var tc of tabcontents) tc.classList.remove("active-tab");
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
 
+/* ── MOBILE MENU ── */
+var sidemenuu=document.getElementById("sidemenu");
+function openmenu(){
+  sidemenuu.classList.add("open");
+  document.body.classList.add("menu-open");
+}
 
-    <script>
-        var tablinks = document.getElementsByClassName("tab-link");
-        var tabcontents = document.getElementsByClassName("tab-content");
-        function opentab(tabname)
-        {
-            for(tablink of tablinks)
-            {
-                tablink.classList.remove("active-link");
-            }
-            for(tabcontent of tabcontents)
-            {
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab")
-        }
-    </script> 
-    <script>
-        var sidemenuu = document.getElementById("sidemenu")
-        function openmenu()
-        {
-            sidemenuu.style.right = "0"
-        }
-        function closemenu()
-        {
-            sidemenuu.style.right = "-220px"
-        }
+function closemenu(){
+  sidemenuu.classList.remove("open");
+  document.body.classList.remove("menu-open");
+}
+document.querySelectorAll('#sidemenu li a').forEach(a=>a.addEventListener('click',closemenu));
 
-    </script>
+/* ── 3D CARD TILT ── */
+const wrap=document.getElementById('card3dWrap');
+const card=document.getElementById('card3d');
+if(wrap&&card){
+    wrap.addEventListener('mousemove',e=>{
+        const r=wrap.getBoundingClientRect();
+        const x=(e.clientX-r.left)/r.width-0.5;
+        const y=(e.clientY-r.top)/r.height-0.5;
+        card.style.transform=`rotateY(${x*20}deg) rotateX(${-y*20}deg)`;
+    });
+    wrap.addEventListener('mouseleave',()=>{card.style.transform='rotateY(0deg) rotateX(0deg)';});
+}
+
+/* ── SCROLL REVEAL ── */
+const revEls=document.querySelectorAll('.reveal,.reveal-left,.reveal-right');
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.1});
+revEls.forEach(el=>obs.observe(el));
+
+/* ── PARTICLES ── */
+(function(){
+    const c=document.createElement('canvas');
+    c.style.cssText='position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:0.2;';
+    document.body.prepend(c);
+    const ctx=c.getContext('2d');let W,H,pts=[];
+    function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
+    resize();window.addEventListener('resize',resize);
+    for(let i=0;i<45;i++) pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.3+0.3,dx:(Math.random()-0.5)*0.3,dy:(Math.random()-0.5)*0.3,o:Math.random()*0.4+0.12});
+    function draw(){
+        ctx.clearRect(0,0,W,H);
+        pts.forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(231,133,48,${p.o})`;ctx.fill();p.x+=p.dx;p.y+=p.dy;if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;});
+        requestAnimationFrame(draw);
+    }
+    draw();
+})();
+
+/* ── CONTACT FORM ── */
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  emailjs.sendForm(
+    "service_85l3kip",
+    "template_t17egnf",
+    this
+  )
+  .then(function(){
+    alert("Message sent successfully ✅");
+  }, function(error){
+    alert("Failed to send ❌");
+    console.log(error);
+  });
+});
+</script>
 </body>
 </html>

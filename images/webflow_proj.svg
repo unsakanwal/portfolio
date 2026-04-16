@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#00060F"/>
+  <rect x="30" y="74" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="110" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="146" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="182" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="218" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="254" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="290" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="326" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="362" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="398" width="740" height="18" fill="white" opacity="0.03"/><rect x="30" y="434" width="740" height="18" fill="white" opacity="0.03"/>
+  
+      <!-- Browser chrome -->
+      <rect x="30" y="30" width="740" height="440" rx="12" fill="#0d0d0d" stroke="#4D9EFF" stroke-width="1.2" stroke-opacity="0.25"/>
+      <!-- title bar -->
+      <rect x="30" y="30" width="740" height="44" rx="12" fill="#161616"/>
+      <rect x="30" y="52" width="740" height="22" fill="#161616"/>
+      <!-- dots -->
+      <circle cx="58" cy="52" r="5.5" fill="#FF5F57"/>
+      <circle cx="76" cy="52" r="5.5" fill="#FFBD2E"/>
+      <circle cx="94" cy="52" r="5.5" fill="#28C840"/>
+      <!-- address bar -->
+      <rect x="116" y="40" width="580" height="24" rx="5" fill="#0a0a0a" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <text x="132" y="56" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.35)" letter-spacing="0.5">webflow.com</text>
+      <!-- refresh icon area -->
+      <text x="708" y="56" font-family="monospace" font-size="11" fill="rgba(255,255,255,0.2)">↻</text>
+    
+  <ellipse cx="670" cy="272" rx="160" ry="110" fill="#4D9EFF" opacity="0.07"/>
+  <rect x="30" y="114" width="4" height="80" rx="2" fill="#4D9EFF"/>
+  
+      <rect x="46" y="102" width="90" height="20" rx="10" fill="#4D9EFF" opacity="0.15"/>
+      <rect x="46" y="102" width="90" height="20" rx="10" fill="none" stroke="#4D9EFF" stroke-width="0.8" opacity="0.4"/>
+      <text x="91" y="116" font-family="monospace" font-size="9" fill="#4D9EFF" text-anchor="middle" letter-spacing="1.5">NO-CODE</text>
+    
+  <text x="46" y="154" font-family="Arial Black,sans-serif" font-size="46" font-weight="900" fill="white" letter-spacing="-1">Webflow Build</text><text x="48" y="158" font-family="Arial Black,sans-serif" font-size="44" font-weight="900" fill="#4D9EFF" letter-spacing="-1" opacity="0.0"> </text>
+  
+      <rect x="46" y="210" width="80" height="22" rx="4" fill="#1A6FCC" opacity="0.2"/>
+      <text x="86" y="225" font-family="monospace" font-size="10" fill="#4D9EFF" text-anchor="middle" letter-spacing="1">Webflow</text>
+    
+  
+      <rect x="510" y="104" width="240" height="336" rx="8" fill="rgba(0,0,0,0.55)" stroke="#4D9EFF" stroke-width="0.8" stroke-opacity="0.2"/>
+      <rect x="510" y="104" width="240" height="26" rx="8" fill="rgba(255,255,255,0.04)"/>
+      <rect x="510" y="117" width="240" height="13" fill="rgba(255,255,255,0.04)"/>
+      <circle cx="524" cy="117" r="4" fill="#FF5F57" opacity="0.7"/>
+      <circle cx="538" cy="117" r="4" fill="#FFBD2E" opacity="0.7"/>
+      <circle cx="552" cy="117" r="4" fill="#28C840" opacity="0.7"/>
+      <text x="526" y="156" font-family="monospace" font-size="10" fill="#4D9EFF" opacity="0.9">$ npm run build</text>
+      <text x="526" y="174" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.3)">✓ Compiled successfully</text>
+      <text x="526" y="190" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.2)">✓ 0 errors, 0 warnings</text>
+      <text x="526" y="206" font-family="monospace" font-size="9" fill="#4D9EFF" opacity="0.5">✓ Ready in 1.2s</text>
+      <text x="526" y="228" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.15)">─────────────────────</text>
+      <text x="526" y="246" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.25)">const <tspan fill="#4D9EFF">site</tspan> = await</text>
+      <text x="526" y="262" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.25)">  deploy(<tspan fill="#4D9EFF" opacity="0.8">&#39;webflow.com&#39;</tspan>)</text>
+      <text x="526" y="278" font-family="monospace" font-size="9" fill="#4D9EFF" opacity="0.7">// Live 🚀</text>
+    
+  
+      <rect x="30" y="432" width="740" height="38" rx="0" fill="rgba(0,0,0,0.6)"/>
+      <rect x="30" y="432" width="740" height="1" fill="#4D9EFF" opacity="0.2"/>
+      <text x="46" y="456" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.25)" letter-spacing="2">VIEW LIVE PROJECT</text>
+      <text x="180" y="456" font-family="monospace" font-size="13" fill="#4D9EFF" opacity="0.9">→</text>
+      <text x="700" y="456" font-family="monospace" font-size="9" fill="rgba(255,255,255,0.2)">↗ webflow.com</text>
+    
+</svg>
